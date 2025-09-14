@@ -1,0 +1,14 @@
+C:\Users\marle\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea semana 13\Semana 13\bin\Debug\net9.0\Semana 13.exe
+C:\Users\marle\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea semana 13\Semana 13\bin\Debug\net9.0\Semana 13.deps.json
+C:\Users\marle\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea semana 13\Semana 13\bin\Debug\net9.0\Semana 13.runtimeconfig.json
+C:\Users\marle\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea semana 13\Semana 13\bin\Debug\net9.0\Semana 13.dll
+C:\Users\marle\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea semana 13\Semana 13\bin\Debug\net9.0\Semana 13.pdb
+C:\Users\marle\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea semana 13\Semana 13\obj\Debug\net9.0\Semana 13.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\marle\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea semana 13\Semana 13\obj\Debug\net9.0\Semana 13.AssemblyInfoInputs.cache
+C:\Users\marle\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea semana 13\Semana 13\obj\Debug\net9.0\Semana 13.AssemblyInfo.cs
+C:\Users\marle\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea semana 13\Semana 13\obj\Debug\net9.0\Semana 13.csproj.CoreCompileInputs.cache
+C:\Users\marle\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea semana 13\Semana 13\obj\Debug\net9.0\Semana 13.dll
+C:\Users\marle\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea semana 13\Semana 13\obj\Debug\net9.0\refint\Semana 13.dll
+C:\Users\marle\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea semana 13\Semana 13\obj\Debug\net9.0\Semana 13.pdb
+C:\Users\marle\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea semana 13\Semana 13\obj\Debug\net9.0\Semana 13.genruntimeconfig.cache
+C:\Users\marle\OneDrive - Universidad Estatal Amazónica\Documentos\Tarea semana 13\Semana 13\obj\Debug\net9.0\ref\Semana 13.dll
